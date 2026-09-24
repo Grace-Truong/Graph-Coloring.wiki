@@ -1,4 +1,4 @@
-#Non-Reducible Configurations
+# Non-Reducible Configurations
 
 Configurations where for every frontier coloring a NCPM was found for every pair of colors.
 
@@ -21,7 +21,7 @@ Configurations where for every frontier coloring a NCPM was found for every pair
 <img width="200" height="200" alt="Screenshot 2025-12-19 145153" src="https://github.com/user-attachments/assets/23f42aa4-f982-4254-8184-e638a4296744" />
 
 
-#Reducible Configurations
+# Reducible Configurations
 
 Configurations where for every frontier coloring there exists an auxiliary graph for a pair of colors where no NCPM is found.
 
@@ -49,7 +49,7 @@ Configurations where for every frontier coloring there exists an auxiliary graph
 <img width="200" height="200" alt="Screenshot 2026-05-22 154304" src="https://github.com/user-attachments/assets/639350f1-70c7-408d-8b19-cc88efccf0fa" />
 <img width="200" height="200" alt="Screenshot 2026-05-20 194356" src="https://github.com/user-attachments/assets/588c8a7c-ad7c-4349-90da-e88295a81ba0" />
 
-##Trivial Reducible Configurations
+## Trivial Reducible Configurations
 
 Configurations where every frontier coloring is immediately extendable
 
@@ -60,9 +60,11 @@ Configurations where every frontier coloring is immediately extendable
 <img width="200" height="200" alt="Screenshot 2026-05-20 193735" src="https://github.com/user-attachments/assets/20b477a0-4b82-43b9-9682-c0d927a481f1" />
 <img width="200" height="200" alt="Screenshot 2026-05-20 194005" src="https://github.com/user-attachments/assets/545e393d-b822-443d-9456-008483a6ed60" />
 
-##Currently Trying
+## Currently Trying
 
 <img width="200" height="200" alt="Screenshot 2026-01-18 171302" src="https://github.com/user-attachments/assets/36cad178-138f-4f51-9291-5fe9ae88925f" />
 <img width="200" height="200" alt="Screenshot 2026-05-22 155421" src="https://github.com/user-attachments/assets/eb54c321-907b-4f94-8f26-7a653122a0b7" />
 
-More detailed descriptions of the configuration results can be found here: https://olucdenver-my.sharepoint.com/:x:/r/personal/grace_truong_ucdenver_edu/Documents/Master%27s%20Configuration%20Results.xlsx?d=wf56f7c9c30744feab05ee1c9f05182c8&csf=1&web=1&e=oq5uNx
+More detailed descriptions of the configuration results can be found here:
+
+https://olucdenver-my.sharepoint.com/:x:/r/personal/grace_truong_ucdenver_edu/Documents/Master%27s%20Configuration%20Results.xlsx?d=wf56f7c9c30744feab05ee1c9f05182c8&csf=1&web=1&e=oq5uNx
