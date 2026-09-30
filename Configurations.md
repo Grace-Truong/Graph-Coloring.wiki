@@ -49,7 +49,7 @@ Configurations where for every frontier coloring there exists an auxiliary graph
 <img width="200" height="200" alt="Screenshot 2026-05-22 154304" src="https://github.com/user-attachments/assets/639350f1-70c7-408d-8b19-cc88efccf0fa" />
 <img width="200" height="200" alt="Screenshot 2026-05-20 194356" src="https://github.com/user-attachments/assets/588c8a7c-ad7c-4349-90da-e88295a81ba0" />
 
-## Trivial Reducible Configurations
+## Immediate Reducible Configurations
 
 Configurations where every frontier coloring is immediately extendable
 
