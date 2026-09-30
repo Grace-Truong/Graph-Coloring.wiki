@@ -41,7 +41,6 @@ Configurations where for every frontier coloring there exists an auxiliary graph
 <img width="200" height="200" alt="Screenshot 2026-06-05 105941" src="https://github.com/user-attachments/assets/caf116ec-deb4-4855-99fd-6d9b2b3e883a" />
 <img width="200" height="200" alt="Screenshot 2026-01-18 133502" src="https://github.com/user-attachments/assets/0445f6f1-e421-417d-951d-66f45b506156" />
 <img width="200" height="200" alt="Screenshot 2026-01-18 134043" src="https://github.com/user-attachments/assets/f3f43095-9a2b-4750-8485-a9fe8d718dd9" />
-<img width="200" height="200" alt="Screenshot 2026-05-22 154304" src="https://github.com/user-attachments/assets/639350f1-70c7-408d-8b19-cc88efccf0fa" />
 <img width="200" height="200" alt="Screenshot 2026-05-20 194356" src="https://github.com/user-attachments/assets/588c8a7c-ad7c-4349-90da-e88295a81ba0" />
 
 ## Immediate Reducible Configurations
