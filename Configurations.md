@@ -34,11 +34,6 @@ Configurations where for every frontier coloring there exists an auxiliary graph
 <img width="200" height="200" alt="Screenshot 2025-11-24 195148" src="https://github.com/user-attachments/assets/45e748c1-c79c-40d2-89f6-27c0f81d937a" />
 <img width="200" height="200" alt="Screenshot 2025-11-24 210646" src="https://github.com/user-attachments/assets/2df646d7-de45-497f-a1fa-97f91b89bb57" />
 <img width="200" height="200" alt="Screenshot 2025-11-24 213219" src="https://github.com/user-attachments/assets/efd8a012-2d7a-49b4-8612-8cd820386ee9" />
-<img width="200" height="200" alt="Screenshot 2025-11-25 154129" src="https://github.com/user-attachments/assets/bc702fdb-ac7e-4991-8793-ec0bfa6fffe5" />
-<img width="200" height="200" alt="Screenshot 2025-11-25 154436" src="https://github.com/user-attachments/assets/0dfc06d2-b13d-4219-bdd9-313f3abd2530" />
-<img width="200" height="200" alt="Screenshot 2025-11-25 154708" src="https://github.com/user-attachments/assets/66f3fec3-4077-43fb-a91e-55ba08e92642" />
-<img width="200" height="200" alt="Screenshot 2025-11-25 155015" src="https://github.com/user-attachments/assets/b924ed51-cc1c-4c26-bad4-c0114261e354" />
-<img width="200" height="200" alt="Screenshot 2025-11-25 155315" src="https://github.com/user-attachments/assets/d9a4b0f4-ba6e-4abe-92b5-43acd61c3460" />
 <img width="200" height="200" alt="Screenshot 2025-12-17 135308" src="https://github.com/user-attachments/assets/5765bc67-1b2e-4bb5-911d-c96f697a85ee" />
 <img width="200" height="200" alt="Screenshot 2025-12-17 135641" src="https://github.com/user-attachments/assets/231eb47c-c7a0-4c2d-99a5-f36a5bf15766" />
 <img width="200" height="200" alt="Screenshot 2025-12-19 131620" src="https://github.com/user-attachments/assets/96ef2a1c-3ab8-4b67-ac39-1dcd88f23ac6" />
