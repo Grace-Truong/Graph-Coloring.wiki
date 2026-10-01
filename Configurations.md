@@ -50,7 +50,6 @@ Configurations where every frontier coloring is immediately extendable
 <img width="200" height="200" alt="Screenshot 2025-11-27 200230" src="https://github.com/user-attachments/assets/78e1dce0-b385-4cfc-9e64-a71b9283abd1" />
 <img width="200" height="200" alt="Screenshot 2025-11-23 210154" src="https://github.com/user-attachments/assets/a3af6e64-48bf-4a88-b7c7-ee4f9046a9ca" />
 <img width="200" height="200" alt="Screenshot 2025-11-24 205053" src="https://github.com/user-attachments/assets/63a801d9-b01f-4cc1-a57d-0bf5f543e426" />
-<img width="200" height="37" alt="Screenshot 2025-11-25 153730" src="https://github.com/user-attachments/assets/d367fc7a-a8a4-4d9d-85b2-12dad174abed" />
 <img width="200" height="200" alt="Screenshot 2026-05-20 193735" src="https://github.com/user-attachments/assets/20b477a0-4b82-43b9-9682-c0d927a481f1" />
 <img width="200" height="200" alt="Screenshot 2026-05-20 194005" src="https://github.com/user-attachments/assets/545e393d-b822-443d-9456-008483a6ed60" />
 
