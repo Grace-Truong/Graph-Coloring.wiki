@@ -49,6 +49,7 @@ Configurations where for every frontier coloring there exists an auxiliary graph
 <img width="200" height="200" alt="Screenshot 2026-05-22 155421" src="https://github.com/user-attachments/assets/eb54c321-907b-4f94-8f26-7a653122a0b7" />
 <img width="200" height="200" alt="Screenshot 2026-12-15 202930" src="https://github.com/user-attachments/assets/7a5c1677-273c-438a-a1cf-d2bf0be231c5" />
 <img width="200" height="200" alt="Screenshot 2026-12-15 203654" src="https://github.com/user-attachments/assets/6d997e4e-c63a-48bf-8a65-5aa64d4e2be6" />
+<img width="200" height="200" alt="Screenshot 2026-01-18 171302" src="https://github.com/user-attachments/assets/36cad178-138f-4f51-9291-5fe9ae88925f" />
 
 
 ## Immediate Reducible Configurations
@@ -61,10 +62,3 @@ Configurations where every frontier coloring is immediately extendable
 <img width="200" height="200" alt="Screenshot 2026-05-20 193735" src="https://github.com/user-attachments/assets/20b477a0-4b82-43b9-9682-c0d927a481f1" />
 <img width="200" height="200" alt="Screenshot 2026-05-20 194005" src="https://github.com/user-attachments/assets/545e393d-b822-443d-9456-008483a6ed60" />
 
-# Currently Trying
-
-<img width="200" height="200" alt="Screenshot 2026-01-18 171302" src="https://github.com/user-attachments/assets/36cad178-138f-4f51-9291-5fe9ae88925f" />
-
-More detailed descriptions of the configuration results can be found here:
-
-https://olucdenver-my.sharepoint.com/:x:/r/personal/grace_truong_ucdenver_edu/Documents/Master%27s%20Configuration%20Results.xlsx?d=wf56f7c9c30744feab05ee1c9f05182c8&csf=1&web=1&e=oq5uNx
