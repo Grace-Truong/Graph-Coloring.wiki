@@ -23,6 +23,7 @@ Configurations where for every frontier coloring a NCPM was found for every pair
 <img width="200" height="200" alt="Screenshot 2026-12-15 151139" src="https://github.com/user-attachments/assets/e459fc88-6cd5-48d6-afe5-1e22dca41a9b" />
 <img width="200" height="200" alt="Screenshot 2026-12-15 151520" src="https://github.com/user-attachments/assets/a15e4658-ec8d-445a-8b2a-f5a97fd1512c" />
 <img width="200" height="200" alt="Screenshot 2026-12-15 203209" src="https://github.com/user-attachments/assets/cc614fe4-ad5c-4935-80cf-e320214619d3" />
+<img width="286" height="256" alt="Screenshot 2026-12-15 213045" src="https://github.com/user-attachments/assets/a54e49db-98ca-41cd-b7a8-027c401d4e86" />
 
 
 # Reducible Configurations
